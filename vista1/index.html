@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnológico de Vanguardia: Innovación y Futuro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo">
+            <span style="color: var(--accent-color); font-weight: 700;">TEC</span>
+            <span style="color: white; font-weight: 300;">| Tecnológico</span>
+        </div>
+        <nav class="main-nav" id="main-nav-links">
+            <a href="#hero">Inicio</a>
+            <a href="#carreras">Programas</a>
+            <a href="#investigacion">Investigación</a>
+            <a href="#admisiones">Admisiones</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </header>
+
+    <section id="hero" class="full-screen-section">
+        <video autoplay muted loop id="video-fondo">
+            <source src="video_campus_loop.mp4" type="video/mp4">
+            Tu navegador no soporta el tag de video.
+        </video>
+        <div class="hero-content">
+                        <h1 style="color: #007BFF;">Liderando la Transformación Digital</h1> 
+            
+                        <p style="color: #007BFF;">Conviértete en el innovador que el mundo necesita. Explora nuestros laboratorios de vanguardia.</p>
+            
+            <a href="#admisiones" class="cta-button">¡Inscríbete Hoy!</a>
+        </div>
+</section>
+
+    <section id="carreras" class="section-padding">
+        <h2>Áreas de Estudio e Innovación</h2>
+
+        <div class="tabs-container">
+            <button class="tab-button active" data-area="ia">Inteligencia Artificial</button>
+            <button class="tab-button" data-area="software">Desarrollo de Software</button>
+            <button class="tab-button" data-area="robotica">Ingeniería en Robótica</button>
+            <button class="tab-button" data-area="datos">Ciencia de Datos</button>
+        </div>
+
+        <div id="carreras-content">
+            <div class="area-content active" id="content-ia">
+                <h3>Maestría en Sistemas Cognitivos</h3>
+                <p>Aprende a diseñar y entrenar modelos de aprendizaje profundo para soluciones empresariales y sociales. Enfoque en ética y aplicaciones reales.</p>
+                <div class="stats-card-container">
+                    <div class="stat-card">
+                        <h4>95%</h4>
+                        <p>Tasa de Empleabilidad</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>IA Labs</h4>
+                        <p>Acceso 24/7 a GPU</p>
+                    </div>
+                     <div class="stat-card">
+                        <h4>+50</h4>
+                        <p>Proyectos de Investigación</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="area-content" id="content-software" style="display: none;">
+                <h3>Ingeniería en Desarrollo de Software</h3>
+                <p>Formación integral en metodologías ágiles, desarrollo web, móvil y arquitecturas de microservicios. Prepara profesionales para la industria 4.0.</p>
+                <div class="stats-card-container">
+                    <div class="stat-card">
+                        <h4>100%</h4>
+                        <p>Proyectos en Equipo</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>DevOps</h4>
+                        <p>Cultura de Integración</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="area-content" id="content-robotica" style="display: none;">
+                <h3>Ingeniería en Robótica Avanzada</h3>
+                <p>Diseña, construye y programa sistemas robóticos inteligentes. Explora la automatización industrial, robótica de servicio y bio-robótica.</p>
+                <div class="stats-card-container">
+                    <div class="stat-card">
+                        <h4>3D Printing</h4>
+                        <p>Laboratorio Exclusivo</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Competencias</h4>
+                        <p>Robótica Nivel Nacional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="area-content" id="content-datos" style="display: none;">
+                <h3>Ciencia de Datos y Big Data</h3>
+                <p>Domina las herramientas y técnicas para extraer conocimiento de grandes volúmenes de datos, toma decisiones informadas y crea soluciones predictivas.</p>
+                <div class="stats-card-container">
+                    <div class="stat-card">
+                        <h4>Python/R</h4>
+                        <p>Enfoque Práctico</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Machine Learning</h4>
+                        <p>Modelos Predictivos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="investigacion" class="section-padding background-light">
+        <h2>Proyectos de **Alto Impacto**</h2>
+        <p>Innovación real que transforma industrias y comunidades.</p>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="tec.jpg" alt="Robot asistiendo en cirugía">
+                <h4>Robótica Médica</h4>
+                <p>Desarrollo de asistentes quirúrgicos de precisión para mejorar la seguridad del paciente.</p>
+            </div>
+            <div class="project-card">
+                <img src="tec.jpg" alt="Gráficos de análisis de datos">
+                <h4>Modelos de Predicción Climática</h4>
+                <p>Análisis de Big Data para la mitigación de riesgos naturales y optimización de recursos.</p>
+            </div>
+            <div class="project-card">
+                <img src="tec.jpg" alt="Estudiantes interactuando con tecnología educativa">
+                <h4>Educación 4.0 con IA</h4>
+                <p>Plataformas de aprendizaje adaptativo impulsadas por Machine Learning para personalización educativa.</p>
+            </div>
+        </div>
+        <a href="#" class="cta-button" style="margin-top: 40px;">Ver todos los proyectos</a>
+    </section>
+
+    <hr>
+
+    <section id="admisiones" class="section-padding">
+        <h2>Proceso de Admisión</h2>
+        <p>Únete a nuestra comunidad de innovadores. ¡Estamos esperando por ti!</p>
+        <div class="admission-steps">
+            <div class="step-card">
+                <h3>1. Regístrate</h3>
+                <p>Completa nuestro formulario en línea.</p>
+            </div>
+            <div class="step-card">
+                <h3>2. Examínate</h3>
+                <p>Realiza el examen de conocimientos.</p>
+            </div>
+            <div class="step-card">
+                <h3>3. Inscríbete</h3>
+                <p>Presenta tu documentación.</p>
+            </div>
+        </div>
+        <a href="#" class="cta-button" style="margin-top: 40px;">Iniciar Proceso de Admisión</a>
+    </section>
+
+    <hr>
+
+    <section id="contacto" class="section-padding background-light">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes preguntas? ¡Estamos aquí para ayudarte!</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Nombre Completo" required>
+            <input type="email" placeholder="Correo Electrónico" required>
+            <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="cta-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer id="main-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>TEC | Contacto</h4>
+                <p>Dirección: Calle de la Innovación #123, Ciudad Tecnológica.</p>
+                <p>Email: <a href="mailto:info@tec.edu.mx">info@tec.edu.mx</a></p>
+                <p>Teléfono: +52 55 1234 5678</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#admisiones">Proceso de Admisión</a></li>
+                    <li><a href="#carreras">Oferta Académica</a></li>
+                    <li><a href="#">Bolsa de Trabajo</a></li>
+                    <li><a href="#">Aviso de Privacidad</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><img src="icon_facebook.png" alt="Facebook"></a>
+                    <a href="#" aria-label="Twitter"><img src="icon_twitter.png" alt="Twitter"></a>
+                    <a href="#" aria-label="LinkedIn"><img src="icon_linkedin.png" alt="LinkedIn"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tecnológico. Todos los derechos reservados. | Desarrollado con ❤️</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
